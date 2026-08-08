@@ -6,7 +6,7 @@ Site institutionnel de la **Coalition des Ingénieurs Africains pour le Dévelop
 
 ## Stack
 
-- **Next.js 15** (App Router) + **React 19** + **TypeScript**
+- **Next.js 16** (App Router) + **React 19** + **TypeScript**
 - **Tailwind CSS v4** — charte graphique définie en tokens dans `src/app/globals.css`
 - **Resend** — envoi par email des formulaires d'adhésion et de contact
 - Polices **Montserrat** (titres) et **Inter** (texte courant), auto-hébergées par `next/font`
