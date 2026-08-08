@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   CIAD — Charte graphique
+   Coalition des Ingénieurs Africains pour le Développement
+   Couleurs extraites du logo et des supports officiels.
+   ========================================================================== */
+
+@theme {
+  /* Vert CIAD — couleur dominante du logo, des bandeaux et des titres */
+  --color-ciad-950: #04220f;
+  --color-ciad-900: #073019;
+  --color-ciad-800: #0b4425;
+  --color-ciad-700: #0f5a30; /* vert principal */
+  --color-ciad-600: #16713d;
+  --color-ciad-500: #1e8d4d;
+  --color-ciad-400: #3aa86a;
+  --color-ciad-300: #6cc593;
+  --color-ciad-200: #a8dfc0;
+  --color-ciad-100: #d6f0e2;
+  --color-ciad-50: #eff9f3;
+
+  /* Or CIAD — accent du logo (« I » et « A » du sigle), titres secondaires, CTA */
+  --color-or-900: #6b4c07;
+  --color-or-800: #8f660c;
+  --color-or-700: #b38214;
+  --color-or-600: #c99a1e;
+  --color-or-500: #d9ab2b; /* or principal */
+  --color-or-400: #e6c258;
+  --color-or-300: #f0d68c;
+  --color-or-200: #f7e8bd;
+  --color-or-100: #fcf4e0;
+  --color-or-50: #fdfaf1;
+
+  /* Vert feuille — élément végétal du logo (développement durable) */
+  --color-feuille: #4caf50;
+
+  /* Neutres chauds — fonds de sections, cartes, séparateurs */
+  --color-ivoire-50: #fdfcf9;
+  --color-ivoire-100: #f7f5ef;
+  --color-ivoire-200: #ece8dd;
+  --color-ivoire-300: #d9d3c4;
+  --color-encre: #16241c; /* texte courant, vert très sombre */
+  --color-encre-doux: #4a5952;
+
+  /* Typographie */
+  --font-titre: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-corps: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Rythme */
+  --radius-ciad: 0.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ivoire-50);
+    color: var(--color-encre);
+    font-family: var(--font-corps);
+    font-size: 1rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-titre);
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-or-300);
+    color: var(--color-ciad-950);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-or-500);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  /* Conteneur standard du site */
+  .conteneur {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 1024px) {
+    .conteneur {
+      padding-inline: 2rem;
+    }
+  }
+
+  /* Suréligne d'accent utilisée sous les titres de section */
+  .filet-or {
+    display: block;
+    width: 3.5rem;
+    height: 3px;
+    background-color: var(--color-or-500);
+    border-radius: 999px;
+  }
+
+  /* Motif discret rappelant la trame « réseau numérique » du visuel */
+  .trame-reseau {
+    background-image: radial-gradient(
+      circle at 1px 1px,
+      color-mix(in srgb, var(--color-or-400) 45%, transparent) 1px,
+      transparent 0
+    );
+    background-size: 26px 26px;
+  }
+}
+
+/* Apparition douce au défilement (progressive enhancement) */
+@media (prefers-reduced-motion: no-preference) {
+  .apparition {
+    animation: apparition 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes apparition {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
