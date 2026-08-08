@@ -37,7 +37,7 @@ export default function Contact() {
                   <h3 className="font-titre text-sm font-bold text-ciad-900">Email</h3>
                   <a
                     href={`mailto:${organisation.email}`}
-                    className="mt-1 block text-sm text-or-700 underline-offset-2 hover:underline"
+                    className="mt-1 inline-block min-h-6 py-0.5 text-sm text-or-700 underline-offset-2 hover:underline"
                   >
                     {organisation.email}
                   </a>
@@ -77,7 +77,7 @@ export default function Contact() {
                         href={r.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-3 text-sm text-ivoire-200/85 transition hover:text-or-300"
+                        className="inline-flex min-h-8 items-center gap-3 py-1 text-sm text-ivoire-200/85 transition hover:text-or-300"
                       >
                         <span className="grid h-8 w-8 place-items-center rounded-full bg-white/10">
                           <Icone className="h-4 w-4" />

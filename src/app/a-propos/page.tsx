@@ -78,7 +78,7 @@ export default function APropos() {
                 <dd className="mt-1">
                   <a
                     href={`mailto:${organisation.email}`}
-                    className="text-or-700 underline-offset-2 hover:underline"
+                    className="inline-block min-h-6 py-0.5 text-or-700 underline-offset-2 hover:underline"
                   >
                     {organisation.email}
                   </a>

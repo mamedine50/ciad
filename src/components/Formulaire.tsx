@@ -177,7 +177,7 @@ export default function Formulaire({ type }: { type: "adhesion" | "contact" }) {
                     name="sujet"
                     value={t.titre}
                     defaultChecked={i === 0}
-                    className="mt-1 accent-[var(--color-or-600)]"
+                    className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--color-or-600)]"
                   />
                   <span>
                     <span className="block text-sm font-semibold text-ciad-900">{t.titre}</span>

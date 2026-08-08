@@ -56,12 +56,12 @@ export default function PiedDePage({ logoSrc }: { logoSrc: string | null }) {
             Navigation
           </h2>
           <span className="filet-or mt-3" />
-          <ul className="mt-5 space-y-2.5 text-sm">
+          <ul className="mt-4 space-y-0.5 text-sm">
             {liensRapides.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}
-                  className="inline-flex items-center gap-2 text-ivoire-200/80 transition hover:text-or-300"
+                  className="inline-flex min-h-6 items-center gap-2 py-1 text-ivoire-200/80 transition hover:text-or-300"
                 >
                   <span className="h-px w-3 bg-or-500/60" />
                   {l.libelle}
@@ -76,12 +76,12 @@ export default function PiedDePage({ logoSrc }: { logoSrc: string | null }) {
             Nos domaines
           </h2>
           <span className="filet-or mt-3" />
-          <ul className="mt-5 space-y-2.5 text-sm">
+          <ul className="mt-4 space-y-0.5 text-sm">
             {domaines.map((d) => (
               <li key={d.slug}>
                 <Link
                   href={`/domaines/${d.slug}`}
-                  className="inline-flex items-center gap-2 text-ivoire-200/80 transition hover:text-or-300"
+                  className="inline-flex min-h-6 items-center gap-2 py-1 text-ivoire-200/80 transition hover:text-or-300"
                 >
                   <span className="h-px w-3 bg-or-500/60" />
                   {d.nom}
@@ -105,7 +105,7 @@ export default function PiedDePage({ logoSrc }: { logoSrc: string | null }) {
               <IconeMail className="mt-0.5 h-4 w-4 shrink-0 text-or-400" />
               <a
                 href={`mailto:${organisation.email}`}
-                className="text-ivoire-200/80 transition hover:text-or-300"
+                className="inline-block min-h-6 py-0.5 text-ivoire-200/80 transition hover:text-or-300"
               >
                 {organisation.email}
               </a>
@@ -132,10 +132,10 @@ export default function PiedDePage({ logoSrc }: { logoSrc: string | null }) {
             © {annee} {organisation.sigle} — {organisation.nom}. Tous droits réservés.
           </p>
           <div className="flex gap-5">
-            <Link href="/mentions-legales" className="transition hover:text-or-300">
+            <Link href="/mentions-legales" className="inline-block py-1 transition hover:text-or-300">
               Mentions légales
             </Link>
-            <Link href="/contact" className="transition hover:text-or-300">
+            <Link href="/contact" className="inline-block py-1 transition hover:text-or-300">
               Nous écrire
             </Link>
           </div>

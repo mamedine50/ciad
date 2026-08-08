@@ -45,6 +45,16 @@ Le logo officiel **n'est pas versionné**. Déposez-le dans `public/` sous le no
 `logo-ciad.svg` (ou `.png` / `.webp`) : il est détecté automatiquement au démarrage et
 remplace le monogramme SVG de repli. Voir [`public/README.md`](public/README.md).
 
+## Favicon et icônes
+
+Trois formats sont livrés dans `src/app/`, déclarés automatiquement par Next.js :
+`icon.svg` (onglets modernes), `favicon.ico` (32 px, navigateurs anciens) et
+`apple-icon.png` (180 px, écran d'accueil iOS). Le motif reprend le continent
+africain en or sur la tuile vert CIAD.
+
+Pour les regénérer après modification de `icon.svg`, rasterisez le SVG en 32 px
+(`favicon.ico`) et 180 px (`apple-icon.png`).
+
 ## Contenu éditorial
 
 Tous les textes du site (vision, mission, valeurs, domaines, activités, publications,
@@ -72,6 +82,16 @@ Protections en place : champ-piège anti-robots, validation serveur des champs
 obligatoires et du format email, longueur limitée à 4 000 caractères, échappement HTML
 avant insertion dans l'email.
 
+## Responsive et accessibilité
+
+Le site a été vérifié sur navigateur réel à 320, 375, 414, 768, 1024, 1280 et
+1536 px, sur l'ensemble des pages : aucun défilement horizontal, aucun élément
+hors cadre, toutes les cibles tactiles au minimum 24 × 24 px (WCAG 2.5.8).
+
+Autres points : navigation clavier avec lien d'évitement, `aria-expanded` sur les
+menus déroulants, fermeture par `Échap` et clic extérieur, fil d'Ariane sur les
+pages intérieures, `aria-label` sur tous les liens iconographiques.
+
 ## Arborescence
 
 ```
@@ -86,6 +106,7 @@ src/
 │   ├── contact/                  Coordonnées + formulaire
 │   ├── mentions-legales/
 │   ├── api/formulaire/route.ts   Envoi email (Resend)
+│   ├── icon.svg, favicon.ico, apple-icon.png
 │   ├── sitemap.ts, robots.ts, not-found.tsx
 │   └── globals.css               Charte graphique (tokens Tailwind)
 ├── components/                   EnTete, PiedDePage, Logo, Formulaire, Ui, Icones

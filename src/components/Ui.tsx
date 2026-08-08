@@ -126,9 +126,9 @@ export function EnTetePage({
       <div className="conteneur relative py-14 sm:py-20">
         {filDAriane && (
           <nav aria-label="Fil d'Ariane" className="mb-5">
-            <ol className="flex flex-wrap items-center gap-2 text-xs text-ivoire-200/60">
+            <ol className="flex flex-wrap items-center gap-x-2 text-xs text-ivoire-200/60">
               <li>
-                <Link href="/" className="transition hover:text-or-300">
+                <Link href="/" className="inline-block py-1.5 transition hover:text-or-300">
                   Accueil
                 </Link>
               </li>
@@ -136,7 +136,7 @@ export function EnTetePage({
                 <li key={item.libelle} className="flex items-center gap-2">
                   <span aria-hidden="true">/</span>
                   {item.href ? (
-                    <Link href={item.href} className="transition hover:text-or-300">
+                    <Link href={item.href} className="inline-block py-1.5 transition hover:text-or-300">
                       {item.libelle}
                     </Link>
                   ) : (

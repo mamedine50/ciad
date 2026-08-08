@@ -66,7 +66,7 @@ export default function EnTete({ logoSrc }: { logoSrc: string | null }) {
           <div className="flex items-center gap-6">
             <a
               href={`mailto:${organisation.email}`}
-              className="inline-flex items-center gap-2 transition hover:text-or-300"
+              className="inline-flex min-h-6 items-center gap-2 transition hover:text-or-300"
             >
               <IconeMail className="h-4 w-4" />
               {organisation.email}
@@ -87,7 +87,7 @@ export default function EnTete({ logoSrc }: { logoSrc: string | null }) {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${organisation.sigle} sur ${r.nom}`}
-                  className="grid h-6 w-6 place-items-center rounded-full bg-white/10 transition hover:bg-or-500 hover:text-ciad-950"
+                  className="grid h-7 w-7 place-items-center rounded-full bg-white/10 transition hover:bg-or-500 hover:text-ciad-950"
                 >
                   <Icone className="h-3.5 w-3.5" />
                 </a>
@@ -118,7 +118,7 @@ export default function EnTete({ logoSrc }: { logoSrc: string | null }) {
                     key={lien.href}
                     href={lien.href}
                     aria-current={actif ? "page" : undefined}
-                    className={`rounded-md px-3 py-2 text-[13px] font-semibold tracking-wide uppercase transition ${
+                    className={`rounded-md px-2.5 py-2 text-[13px] font-semibold whitespace-nowrap uppercase transition ${
                       actif ? "text-or-600" : "text-ciad-900 hover:text-or-600"
                     }`}
                   >
@@ -134,7 +134,7 @@ export default function EnTete({ logoSrc }: { logoSrc: string | null }) {
                     aria-expanded={deroule}
                     aria-haspopup="true"
                     onClick={() => setOuvert(deroule ? null : lien.href)}
-                    className={`inline-flex items-center gap-1 rounded-md px-3 py-2 text-[13px] font-semibold tracking-wide uppercase transition ${
+                    className={`inline-flex items-center gap-1 rounded-md px-2.5 py-2 text-[13px] font-semibold whitespace-nowrap uppercase transition ${
                       actif ? "text-or-600" : "text-ciad-900 hover:text-or-600"
                     }`}
                   >
@@ -174,7 +174,7 @@ export default function EnTete({ logoSrc }: { logoSrc: string | null }) {
           <div className="flex items-center gap-2">
             <Link
               href="/adherer"
-              className="hidden items-center gap-2 rounded-lg bg-or-500 px-5 py-2.5 text-sm font-bold tracking-wide text-ciad-950 uppercase shadow-sm transition hover:bg-or-400 sm:inline-flex"
+              className="hidden items-center gap-2 rounded-lg bg-or-500 px-5 py-2.5 text-sm font-bold whitespace-nowrap text-ciad-950 uppercase shadow-sm transition hover:bg-or-400 sm:inline-flex"
             >
               <IconeUtilisateur className="h-4 w-4" />
               Adhérer

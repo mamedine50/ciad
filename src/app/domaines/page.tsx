@@ -58,7 +58,7 @@ export default function Domaines() {
 
                 <Link
                   href={`/domaines/${d.slug}`}
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold tracking-wide text-or-700 uppercase"
+                  className="mt-6 inline-flex min-h-6 items-center gap-2 py-1 text-sm font-bold tracking-wide text-or-700 uppercase"
                 >
                   Voir le détail
                   <IconeFleche className="h-4 w-4 transition-transform group-hover:translate-x-1" />
